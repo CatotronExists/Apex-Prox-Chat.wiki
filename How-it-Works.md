@@ -3,7 +3,7 @@ Proximity chat is quite simple, it is made of 3 parts that all work together to 
 - A Discord Bot
 - API Caller
 - & API Decoder
-The program uses a 'cell tower' method to put players into the closest POI. [Read more about it here]()
+The program uses a 'cell tower' method to put players into the closest POI. [Read more about it here](https://github.com/CatotronExists/Apex-Prox-Chat/wiki/Cell-Tower-Method)
 
 ## Discord Bot
 The Discord bot takes the output from the API Decoder and moves players accordingly.
