@@ -7,7 +7,7 @@ Players who do not have administrator permissions in the Discord Server will not
 Overall I hope proximity chat adds and extra bit of fun to Apex custom games. If there is enough demand I will make proximity chat not based in discord, and based on your current location. This is a proof of concept, and the concept certainly has been proven.
 
 ## Pages
-Learn how to setup Proximity Chat for yourself: [GUIDE](https://github.com/CatotronExists/Apex-Prox-Chat/wiki/Quick-Start-Guide)
-Find out how this all works: [INFORMATION](https://github.com/CatotronExists/Apex-Prox-Chat/wiki/How-it-Works)
-What is the 'Cell Tower Method'?: [FIND OUT](https://github.com/CatotronExists/Apex-Prox-Chat/wiki/Cell-Tower-Method)
+Learn how to setup Proximity Chat for yourself -->> [GUIDE](https://github.com/CatotronExists/Apex-Prox-Chat/wiki/Quick-Start-Guide)\
+Find out how this all works ---------------------->> [INFORMATION](https://github.com/CatotronExists/Apex-Prox-Chat/wiki/How-it-Works)\
+What is the 'Cell Tower Method'? ---------------->> [FIND OUT](https://github.com/CatotronExists/Apex-Prox-Chat/wiki/Cell-Tower-Method)
 
